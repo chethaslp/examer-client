@@ -1,0 +1,1 @@
+web: gunicorn wsgi --max-requests 1000 --preload
